@@ -1,0 +1,16 @@
+# Зависимости
+node_modules/
+back-end/node_modules/
+front-end/node_modules/
+
+# Секреты
+.env
+back-end/.env
+
+# Кэш инструментов
+.vite/
+.eslintcache
+
+# Сборка
+dist/
+build/
